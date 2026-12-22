@@ -1,0 +1,10 @@
+{
+  "rail": [
+    { "stage": "brief",    "needs": ["goal", "acceptance criteria", "constraints"] },
+    { "stage": "plan",     "needs": ["work breakdown", "risks", "test plan"] },
+    { "stage": "build",    "needs": ["changes linked to tasks", "review verdict"] },
+    { "stage": "verify",   "needs": ["test results", "screenshots per case", "open issues"] },
+    { "stage": "handover", "needs": ["release notes", "known limits", "sign-off"] }
+  ],
+  "report_to": "admin-panel"
+}
