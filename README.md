@@ -61,6 +61,24 @@ Selected modules and examples. Click to expand.
 
 </details>
 
+## Run it
+
+Node.js 22.5+ (uses the built-in `node:sqlite`), no dependencies.
+
+```bash
+node bin/ethan.mjs init examples/rail.json
+node bin/ethan.mjs add brief goal "Let shop owners export orders to CSV"
+node bin/ethan.mjs close brief          # refused until all of the stage's evidence is in
+node bin/ethan.mjs report --post https://panel.example.com/api/rails
+npm test
+```
+
+| Path | What it is |
+|---|---|
+| [`src/rail.mjs`](src/rail.mjs) | Stages, evidence, gates and reopening, stored in SQLite |
+| [`bin/ethan.mjs`](bin/ethan.mjs) | The command line |
+| [`test/rail.test.mjs`](test/rail.test.mjs) | Tests, including resuming after a restart |
+
 ---
 
 <div align="center">
