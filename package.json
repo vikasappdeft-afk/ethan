@@ -1,0 +1,10 @@
+{
+  "name": "ethan",
+  "version": "0.4.0",
+  "description": "Drive a repository from brief to handover on a gated, evidence-based rail",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "ethan": "bin/ethan.mjs" },
+  "engines": { "node": ">=22.5" },
+  "scripts": { "test": "node --no-warnings --test test/*.test.mjs" }
+}
